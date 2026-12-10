@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Hermes over ACP",
+    "description": "Delegate work from a DeepSeek Harness session to a Hermes Agent over the Agent Client Protocol, locally or across SSH. Adds hermes_profiles, hermes_agent, hermes_run, hermes_chat, hermes_sessions and hermes_status.",
+    "detail": "docs/DETAIL.md"
+  }
+}

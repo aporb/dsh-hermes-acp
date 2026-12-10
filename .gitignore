@@ -1,0 +1,10 @@
+node_modules/
+*.tgz
+.DS_Store
+# Local, machine-specific bridge configuration. The public repo ships
+# hermes-acp.example.json only; real hosts, profiles and tokens never land here.
+hermes-acp.json
+hermes-acp.local.json
+.env
+coverage/
+temp/

@@ -1,0 +1,8 @@
+# Rows this bundle inserts into its profile layer.
+#
+# The row id is stable so a profile patch can target it (for example to disable
+# the bridge or restate its config). `name` is the package specifier the profile
+# resolves; keep it identical to package.json `name`.
+- insert:
+    - id: dsh-hermes-acp
+      name: dsh-hermes-acp

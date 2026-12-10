@@ -1,0 +1,12 @@
+{
+  "host": "YOUR-SSH-HOST",
+  "profile": "YOUR-PROFILE",
+  "command": "hermes",
+  "acpArgs": ["acp", "--accept-hooks"],
+  "sshArgs": [],
+  "approval": "edits",
+  "remoteCwd": "/tmp",
+  "timeoutMs": 300000,
+  "idleMs": 600000,
+  "maxChildren": 4
+}
