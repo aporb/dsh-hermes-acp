@@ -39,6 +39,12 @@ A protocol change updates `docs/PROTOCOL.md` in the same commit. A security-rele
 | Unit tests | `npm test` | Every test under `test/*.test.js` passes; no test reaches a real host |
 | Pre-merge gate | `npm run gate` | The full repository gate: tests plus the checks `scripts/gate.sh` performs. It must pass on the commit you want merged |
 
+Install the hook once per clone so the gate runs before every push:
+
+```sh
+bash scripts/install-hooks.sh
+```
+
 Rules:
 
 - A failing gate is fixed, not skipped. Do not add `--test-skip-pattern` or an environment switch to hide a failure.

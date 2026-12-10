@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Pre-push gate: run the repository gate before any push.
+# Installed by `bash scripts/install-hooks.sh` (core.hooksPath=.githooks).
+set -euo pipefail
+
+root="$(git rev-parse --show-toplevel)"
+cd "$root"
+
+if [ ! -x scripts/gate.sh ] && [ ! -f scripts/gate.sh ]; then
+  echo "pre-push: scripts/gate.sh is missing; refusing to push" >&2
+  exit 1
+fi
+
+if ! bash scripts/gate.sh; then
+  echo "pre-push: gate failed; push blocked. Fix the failure or run the gate by hand." >&2
+  exit 1
+fi
